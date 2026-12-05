@@ -321,22 +321,23 @@ document.addEventListener('DOMContentLoaded', function () {
                );
             });
             document.querySelector('#scoreboard').replaceChildren(
-               counties.createElement({
-                  county: countiesInfo[nextElementsForComparison[0]],
-                  classList: ['county-code', 'county-colour-name'],
-                  textType: 'countyCode',
-                  colourStyle: 'scoreboard',
-                  awayCounty: countiesInfo[nextElementsForComparison[1]],
-                  tooltipType: 'countyName'
-               }),
-               counties.createElement({
-                  county: countiesInfo[nextElementsForComparison[1]],
-                  classList: ['county-code', 'county-colour-name'],
-                  textType: 'countyCode',
-                  colourStyle: 'scoreboard',
-                  homeCounty: countiesInfo[nextElementsForComparison[0]],
-                  tooltipType: 'countyName'
-               })
+               ...nextElementsForComparison.map(
+                  (nextElementForComparison, which) => counties.createElement({
+                     county: countiesInfo[nextElementForComparison],
+                     classList: ['county-code', 'county-colour-name'],
+                     textType: 'countyCode',
+                     colourStyle: 'scoreboard',
+                     homeCounty: (
+                        which === 1
+                        && countiesInfo[nextElementsForComparison[0]]
+                     ),
+                     awayCounty: (
+                        which === 0
+                        && countiesInfo[nextElementsForComparison[1]]
+                     ),
+                     tooltipType: 'countyName'
+                  })
+               )
             );
          } else {
             document.querySelector('#instructions').textContent = 'Final ranking:';
