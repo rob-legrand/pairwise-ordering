@@ -50,6 +50,17 @@ h1 {
    box-shadow: 0px 0px 10px 15px rgb(240, 225, 210);
 }
 
+.county-code {
+   font-family: Inconsolata, Consolas, "Andale Mono", AndaleMono, monospace;
+}
+
+.county-colour-name {
+   border-style: solid;
+   border-width: 3px;
+   margin: 5px;
+   padding: 9px;
+}
+
 .pairwise-choice {
    align-items: center;
    border-color: rgb(135, 135, 135);
@@ -100,4 +111,9 @@ h1 {
    flex-direction: column;
    justify-content: center;
    margin: 5px;
+}
+
+.scoreboard-matchup {
+   display: flex;
+   flex-direction: row;
 }
