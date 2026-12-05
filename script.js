@@ -320,12 +320,31 @@ document.addEventListener('DOMContentLoaded', function () {
                   })
                );
             });
+            document.querySelector('#scoreboard').replaceChildren(
+               counties.createElement({
+                  county: countiesInfo[nextElementsForComparison[0]],
+                  classList: ['county-code', 'county-colour-name'],
+                  textType: 'countyCode',
+                  colourStyle: 'scoreboard',
+                  awayCounty: countiesInfo[nextElementsForComparison[1]],
+                  tooltipType: 'countyName'
+               }),
+               counties.createElement({
+                  county: countiesInfo[nextElementsForComparison[1]],
+                  classList: ['county-code', 'county-colour-name'],
+                  textType: 'countyCode',
+                  colourStyle: 'scoreboard',
+                  homeCounty: countiesInfo[nextElementsForComparison[0]],
+                  tooltipType: 'countyName'
+               })
+            );
          } else {
             document.querySelector('#instructions').textContent = 'Final ranking:';
             document.querySelector('#pairwise-input').style.display = 'none';
             choiceDivs.forEach(function (choiceDiv) {
                choiceDiv.replaceChildren();
             });
+            document.querySelector('#scoreboard').replaceChildren();
          }
          document.querySelector('#output').replaceChildren(
             counties.createElement({
