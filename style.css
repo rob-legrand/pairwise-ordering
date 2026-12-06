@@ -52,7 +52,7 @@ h1 {
 }
 
 .county-code {
-   font-family: Inconsolata, Consolas, "Andale Mono", AndaleMono, monospace;
+   font-family: var(--monospace);
 }
 
 .county-colour-name {
