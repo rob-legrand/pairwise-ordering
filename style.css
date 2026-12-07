@@ -118,3 +118,8 @@ h1 {
    display: flex;
    flex-direction: row;
 }
+
+.scoreboard-matchup .county-colour-name {
+   border-width: 0px;
+   margin: 0px;
+}
