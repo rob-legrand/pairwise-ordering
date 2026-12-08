@@ -117,6 +117,7 @@ h1 {
 .scoreboard-matchup {
    display: flex;
    flex-direction: row;
+   justify-content: center;
 }
 
 .scoreboard-matchup .county-colour-name {
