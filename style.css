@@ -2,7 +2,9 @@
 
 :root {
    --monospace: Inconsolata, Consolas, "Andale Mono", AndaleMono, monospace;
-   --serif: Georgia, Didot, Palatino, "Palatino Linotype", "Book Antiqua", Garamond, "Goudy Old Style", Perpetua, Baskerville, Gentium, serif;
+   --serif:
+      Georgia, Didot, Palatino, "Palatino Linotype", "Book Antiqua",
+      Garamond, "Goudy Old Style", Perpetua, Baskerville, Gentium, serif;
    box-sizing: border-box;
 }
 
