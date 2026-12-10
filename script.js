@@ -380,7 +380,7 @@ document.addEventListener('DOMContentLoaded', function () {
                                        countiesInfo[element].classLevel + ' '
                                        + countiesInfo[element].countyName + ' '
                                        + po.getNumElementsLessThan(preorder, element)
-                                       + '\u2013' // en dash
+                                       + '\u{2013}' // en dash
                                        + po.getNumElementsGreaterThan(preorder, element)
                                     ]
                                  })
