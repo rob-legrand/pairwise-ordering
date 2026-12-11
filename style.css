@@ -127,3 +127,6 @@ h1 {
    border-width: 0px;
    margin: 0px;
 }
+
+@media screen and (prefers-color-scheme: dark) {
+}
