@@ -135,4 +135,12 @@ h1 {
 }
 
 @media screen and (prefers-color-scheme: dark) {
+   :root {
+      --background-colour: rgb(255, 245, 225);
+      --border-colour: rgb(135, 135, 135);
+      --box-shadow-colour: rgb(240, 225, 210);
+      --choice-background-colour: rgb(255, 255, 255);
+      --header-colour: rgb(30, 60, 90);
+      --hover-border-colour: rgb(0, 0, 0);
+   }
 }
