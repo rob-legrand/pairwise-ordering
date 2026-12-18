@@ -11,6 +11,7 @@
    --serif:
       Georgia, Didot, Palatino, "Palatino Linotype", "Book Antiqua",
       Garamond, "Goudy Old Style", Perpetua, Baskerville, Gentium, serif;
+   --text-colour: rgb(0, 0, 0);
    box-sizing: border-box;
 }
 
@@ -21,6 +22,7 @@
 body {
    align-items: center;
    background-color: var(--background-colour);
+   color: var(--text-colour);
    display: flex;
    flex-direction: column;
    font-family: var(--serif);
@@ -142,5 +144,6 @@ h1 {
       --choice-background-colour: rgb(255, 255, 255);
       --header-colour: rgb(30, 60, 90);
       --hover-border-colour: rgb(0, 0, 0);
+      --text-colour: rgb(0, 0, 0);
    }
 }
