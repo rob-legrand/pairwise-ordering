@@ -13,6 +13,7 @@
       Garamond, "Goudy Old Style", Perpetua, Baskerville, Gentium, serif;
    --text-colour: rgb(0, 0, 0);
    box-sizing: border-box;
+   color-scheme: dark light;
 }
 
 *, *:before, *:after {
